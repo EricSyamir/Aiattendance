@@ -1,0 +1,48 @@
+# Report files (excluded from repository)
+Final_Report.md
+IJAI_Report.md
+
+# Temporary files
+ilovepdf_pages-to-jpg/
+
+# Database credentials (if using config file)
+config.php
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Cache files
+*.cache
+cache/
+
+# Uploads (if any)
+uploads/*
+!uploads/.gitkeep
+
+# Backup files
+*.bak
+*.backup
+*.sql.bak
+
+# PHP specific
+composer.lock
+vendor/
+
+# Node modules (if any)
+node_modules/
+package-lock.json
+
